@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"w25\startup_stm32f103xb.o"
+"w25\main.o"
+"w25\gpio.o"
+"w25\spi.o"
+"w25\usart.o"
+"w25\stm32f1xx_it.o"
+"w25\stm32f1xx_hal_msp.o"
+"w25\stm32f1xx_hal_gpio_ex.o"
+"w25\stm32f1xx_hal_spi.o"
+"w25\stm32f1xx_hal.o"
+"w25\stm32f1xx_hal_rcc.o"
+"w25\stm32f1xx_hal_rcc_ex.o"
+"w25\stm32f1xx_hal_gpio.o"
+"w25\stm32f1xx_hal_dma.o"
+"w25\stm32f1xx_hal_cortex.o"
+"w25\stm32f1xx_hal_pwr.o"
+"w25\stm32f1xx_hal_flash.o"
+"w25\stm32f1xx_hal_flash_ex.o"
+"w25\stm32f1xx_hal_exti.o"
+"w25\stm32f1xx_hal_uart.o"
+"w25\system_stm32f1xx.o"
+--strict --scatter "w25\w25.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "w25.map" -o w25\w25.axf

@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"wendu\startup_stm32f103xb.o"
+"wendu\main.o"
+"wendu\gpio.o"
+"wendu\i2c.o"
+"wendu\usart.o"
+"wendu\stm32f1xx_it.o"
+"wendu\stm32f1xx_hal_msp.o"
+"wendu\stm32f1xx_hal_gpio_ex.o"
+"wendu\stm32f1xx_hal_i2c.o"
+"wendu\stm32f1xx_hal.o"
+"wendu\stm32f1xx_hal_rcc.o"
+"wendu\stm32f1xx_hal_rcc_ex.o"
+"wendu\stm32f1xx_hal_gpio.o"
+"wendu\stm32f1xx_hal_dma.o"
+"wendu\stm32f1xx_hal_cortex.o"
+"wendu\stm32f1xx_hal_pwr.o"
+"wendu\stm32f1xx_hal_flash.o"
+"wendu\stm32f1xx_hal_flash_ex.o"
+"wendu\stm32f1xx_hal_exti.o"
+"wendu\stm32f1xx_hal_uart.o"
+"wendu\system_stm32f1xx.o"
+--strict --scatter "wendu\wendu.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "wendu.map" -o wendu\wendu.axf
